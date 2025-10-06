@@ -1,0 +1,183 @@
+body{
+    background: #EFCEAD; 
+    font-family: Georgia, serif; 
+    font-variant: small-caps;
+    overflow-x: hidden;
+}
+html{
+    scroll-behavior: smooth;
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul{
+    list-style: unset;
+    margin:0%;
+    padding:0%;
+}
+
+li{
+    display: inline-block;
+    margin-right:135px;
+    margin-top: 0px;
+}
+#main1 h3{
+    font-size: 50px; /* Large font size for the heading */
+    margin-top: 50px; /* Adds space at the top */
+}
+nav ul li a {
+    line-height: 60px; /* align links to header height */
+}
+
+header{
+    position: fixed; 
+    top:0; left:0; right:0; 
+    padding: 0 1.5rem; 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between;
+    z-index: 1000; 
+    box-shadow: 5px 5px 10px rgba(51,36,33,2);
+    background-color:#FFE5B4; 
+}
+
+header .logo{
+    font-size: 1.5rem;
+    font-weight: bolder;
+    color: rgb(46, 20, 20);
+    text-decoration: none;
+}
+
+.container-homepage{
+    height: 100vh; /* Ensures container takes up the full height of the viewport */
+    position: relative; /* Establishes a positioning context for child elements */
+    width: 100vw;   /* full width of screen */
+    height: 100vh;  /* full height of screen */
+    margin: 0;
+    padding: 0;
+
+}
+
+#main1{
+    text-align: center; /* Centers the text horizontally */
+    display: flex; /* Uses flexbox for layout */
+    padding: 10rem 2rem 2rem; /* Adds padding around the content */
+    flex-direction: column; /* Stacks child elements vertically */
+    align-items: center; /* Centers child elements horizontally */
+    min-height: 100vh; /* Ensures the section takes at least the full viewport height */
+    margin: 0px; /* Adds vertical margins */
+    opacity: 1; /* Ensures full opacity */
+    position: relative; /* Positions it relative to the container */
+    z-index: 2; /* Ensures it's on top of the container background */
+}
+#main1 span{
+    font-size: 22px; /* Smaller font size for description */
+}
+.container-homepage::before{
+    content: ""; /* Required to create a pseudo-element */
+    position: absolute; /* Positions the pseudo-element */
+    top: 0px; left:0; /* Anchors it to the top-left corner */
+    width:100%; /* Ensures it spans the full width */
+    height:100%; /* Ensures it spans the full height */
+    background: url("bookstore.jpg") no-repeat center center; /* Sets the background image */
+    background-size: cover; /* Ensures the image covers the full container */
+    opacity: 0.5; /* Makes the background slightly transparent */
+    z-index: 1; /* Places the background behind the content */
+}
+.section {
+  min-height: 100vh;
+  padding: 8rem 2rem 2rem; /* top padding avoids header overlap */
+  text-align: center;
+  background: #fdf6ec;
+}
+
+.section:nth-child(even) {
+  background: #f9e4c8;
+}
+
+/* Product Table */
+.product-table {
+  width: 90%;
+  margin: 2rem auto;
+  border-spacing: 20px;
+}
+
+.product-table td {
+  vertical-align: top;
+  text-align: center;
+}
+#products_available{
+        font-size: 2rem; /* Font size for captions */
+        font-weight: bold; /* Bold text */
+        text-align: center; /* Center align captions */
+        color: #5E2C04; /* Caption color */
+        padding: 10px; /* Padding around the caption */
+        margin-bottom: 20px; /* Space below the caption */
+        margin-top: 160px;
+}
+
+.product-box {
+  background: #876e4b;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.product-box:hover {
+  transform: translateY(-5px);
+}
+
+.product-box img {
+  width: 180px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.product-box h3 {
+  margin: 0.8rem 0 0.3rem;
+  font-size: 1.2rem;
+  color: #2e1414;
+}
+
+.product-box p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.product-box .price {
+  display: block;
+  margin-top: 0.5rem;
+  font-weight: bold;
+  color: #352219;
+}
+.product-box dl {
+  text-align: center;      /* center-align the entire definition list */
+  margin-top: 1rem;        /* space above description */
+  background: #ebdac2;     /* lighter background */
+  padding: 0.8rem;
+  border-radius: 8px;  
+}
+
+
+.product-box dt {
+  font-weight: bold;
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+.product-box dd {
+  font-size: 1.4rem;
+  margin-left: 0;          /* remove default indent */
+  margin-bottom: 0.8rem;   /* space below description */
+  line-height: 2;        /* make text easier to read */
+}
+
+/*contacts section styling done internally in index.html*/
+
+
